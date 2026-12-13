@@ -54,8 +54,10 @@ window.onload = function() {
 
     createBricks()
     if(!gameStarted){
-        context.font = "36px helvetica";
+        context.font = "bold 36px helvetica";
         context.fillText("BREAKOUT", 250, 250)
+        context.font = "bold italic 18px helvetica";
+        context.fillText("Press SPACE to start", 250, 270)
     }
     context.font = "16px helvetica"
     context.fillText("Score: "+score, 20, 20)
@@ -86,7 +88,7 @@ function frame(){
         ball.velocityX *= -1
     }
     else if(ball.y + ball.height >= boardHeight){
-        context.font = "40px helvetica";
+        context.font = "bold 40px helvetica";
         context.fillStyle = "yellow"
         context.shadowBlur = 0
         context.fillText("GAME OVER", 225, 250)
@@ -103,7 +105,7 @@ function frame(){
             score += 1
             brickCount -= 1
             if(brickCount==0){
-                context.font = "40px helvetica";
+                context.font = "bold 40px helvetica";
                 context.fillStyle = "yellow"
                 context.shadowBlur = 0
                 context.fillText("GAME OVER", 225, 250)
