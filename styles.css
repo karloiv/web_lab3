@@ -1,0 +1,10 @@
+body{
+    background-color: lightgray;
+}
+#game{
+    background-color: black;
+    border:5px solid #FFFFFF;
+}
+#score{
+    color:white;
+}
